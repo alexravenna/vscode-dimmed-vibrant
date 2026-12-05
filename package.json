@@ -45,7 +45,7 @@
     "url": "https://github.com/alexravenna/vscode-dimmed-vibrant/issues"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.0",
     "@vscode/vsce": "^4.1.1",
     "husky": "^9.1.7",
